@@ -1,23 +1,23 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Thu, 31 Dec 2026 21:28:01 +0000
+Date: Thu, 31 Dec 2026 21:44:54 +0000
 MD5Sum:
- 66ae917671d9874702963024db7a701a              694 Packages
- 6afbeff63528caa0a218fb1942556020              505 Packages.gz
+ 446c58c9e1205886e97c75236585acf1              715 Packages
+ 5c660c6fdf4b271802d161439bb95493              517 Packages.gz
 SHA1:
- bd8b30ad019d865cd41f59657082bc01e157c8e2              694 Packages
- 72c12ef8da04257a0e7f6cd3f65cb8409c023a1d              505 Packages.gz
+ dcc35bccc7f2ed61eb5dd1af8b0b33463dd7af64              715 Packages
+ 547f27cd680b75b26b84508be9adda80441ec1bb              517 Packages.gz
 SHA256:
- 3f554310097a936519b8a95f1063df2be6ec34b5147c84de23dc67c8d026108d              694 Packages
- 923d231df41c8dfedc0fa195ffff23f53fc1ee4399c0e9c140d8cf4c8194aa35              505 Packages.gz
+ 15b74e2110d0bbafc3e08f47c120eee613c4f008057e31a91fed234b259f4f80              715 Packages
+ 6a7816e17224ddfa88174f62f96259e2e8733fd670ad9a69fd97ca149cdf25dd              517 Packages.gz
 SHA512:
- 013e26fbccc868f438a4b3872252b3b0d4ef421bb37b7b7c9c74b90de7dd1419fd0af86893a90bba350f4877a9e65ecc7c14f9e6133249c11310f91c36371567              694 Packages
- a6e3d57c0354790d28bcc00f1db35ab84bac743d75ce00db6af5388e7d1b13fcc9adfacfec5055a5b7fc94f754b02d25b1cdcee33f4782bf00bd675dfdc9994e              505 Packages.gz
+ 5f8ef2785ddca7d489bf6290acb37980f2810a11c306cfcf4f0ba8540b9759a9de1f4b723509d74777725caa47ba07e8d8a4f8e3df58a6b21316263d032fe8da              715 Packages
+ 396de7875e9475d0730d1bb482343f17a69a259717f684b3ec2382a5885ff75e0532214d6289b01a6a7a057c54c518845368d6d659f710bdd94f81631a48eacb              517 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRUcoZnjhShIwmQS2QOOa0xjFiDVQUCazbI4QAKCRAOOa0xjFiD
-VV7EAP9tLUa3UVlIJhOdyy5zR0y8EtCDu8Y0YyU4F6fmFNTUtQD+O2ziNm1BU+qF
-7isnKn1t9hvhqAECGrws6le8VRQe5gQ=
-=Y4IY
+iHUEARYKAB0WIQRUcoZnjhShIwmQS2QOOa0xjFiDVQUCazbM1gAKCRAOOa0xjFiD
+VRu3AP9kxZB96HJfCyrs/q1cQ2jRlUF3SdP+AauJev8nGnANsAEA7PM3aydWlxUN
+QHaPzzL0MgVZqrYm9mcSJzthPGE/Cgk=
+=fekW
 -----END PGP SIGNATURE-----
