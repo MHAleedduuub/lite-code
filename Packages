@@ -1,16 +1,16 @@
 Package: lite-code
 Architecture: all
-Version: 3.2
+Version: 3.6
 Priority: optional
 Section: devel
 Maintainer: Mohamed <mohamed@localhost>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gtksource-4, gir1.2-vte-2.91, iproute2
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gtksource-4, gir1.2-vte-2.91, iproute2, xdg-utils, libsecret-1-0, ca-certificates
 Recommends: p7zip-full
-Filename: ./lite-code_3.2_all.deb
-Size: 9136
-MD5sum: e1f19dac315ea3e3d5da14db80be1174
-SHA1: 58be6ebfcc6bc0a2e0bb5dc3e51181e9202def54
-SHA256: 23dae1445fda490677e12e7fc849a1c6bc5b49c5340ff7f19b419f459feed2ef
-SHA512: dbf1b656ef739b641f0c30e081fec8fa5fbf1523b25878b1f952b4ee4372dc6e64014f1dbf05e2e0225da1bc8730c05a145f57e34a81003cc813678aca1be873
+Filename: ./lite-code_3.6_all.deb
+Size: 10708
+MD5sum: 6ebbfa3f42780e086175252e0025d223
+SHA1: 25bc1efde4e8ae2b5fe36a6fa7e70452d4c36b9e
+SHA256: 106550b772b182cb9e27351ac46a2f4e6217958ce1967e73fe40229a1eb67074
+SHA512: c86de5bb1dc935ab1ccf4bd73623449d69bc2c45b3129f7dc398e58b8373356161241c748f290b65f15ef8b4d6154f96ea698c90baaa02b783c590cb595bd183
 Description: Small native code editor with terminal and ports view
 
