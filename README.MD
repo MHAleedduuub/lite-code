@@ -3,6 +3,7 @@
 A small native code editor for Linux. No Electron, built with Python and GTK.
 
 ![Screenshot](lite-code-ui.png)
+..3.8.1
 
 ## Features
 - Multiple projects and multiple terminals
