@@ -41,6 +41,8 @@ curl -fsSL https://mhaleedduuub.github.io/lite-code/install.sh | sh
 | Ctrl+, | Settings |
 
 ## Writing an extension
+## Extensions
+Browse and share extensions: https://lite-extensions.mdthing.kdns.fr/
 
 A `.zip` with two files at its root.
 
